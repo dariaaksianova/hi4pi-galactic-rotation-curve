@@ -17,11 +17,11 @@ The work combines astronomical data analysis, numerical computation and scientif
 ## Features
 
 - HI4PI survey data processing
-- Galactic rotation curve analysis
-- Line-of-sight velocity calculations
-- Astronomical coordinate transformations
-- Scientific data visualisation
-- Numerical data analysis
+- Signal processing and peak detection
+- Galactic hydrogen cloud mapping
+- Milky Way rotation curve reconstruction
+- Scientific visualisation with Python
+- Comparison with observational reference data
 
 ---
 
@@ -34,15 +34,21 @@ The work combines astronomical data analysis, numerical computation and scientif
 
 ---
 
-## Example Results
+## Results
 
-### Galactic Rotation Curve
+### Milky Way Rotation Curve
 
-*(Insert figure here)*
+The calculated Galactic rotation curve derived from HI 21 cm observations. The nearly flat rotation profile at large radii is consistent with the presence of dark matter.
 
-### HI Sky Map
+![Rotation Curve](figures/rotation_curve.png)
 
-*(Insert figure here)*
+---
+
+### Comparison with Published HI Velocity Map
+
+Comparison between the calculated 2D tangential velocity map (left) and the published reference map from Giuliani et al. (right). The reconstructed large-scale velocity structure shows good agreement with observational data.
+
+![Velocity Map Comparison](figures/comparison.png)
 
 ---
 
