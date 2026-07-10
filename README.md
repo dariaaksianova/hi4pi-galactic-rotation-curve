@@ -48,7 +48,7 @@ The calculated Galactic rotation curve derived from HI 21 cm observations. The n
 
 Comparison between the calculated 2D tangential velocity map (left) and the published reference map from Giuliani et al. (right). The reconstructed large-scale velocity structure shows good agreement with observational data.
 
-![Velocity Map Comparison](figures/comparison.png)
+![Velocity Map Comparison](figures/comparison_reference.png)
 
 ---
 
